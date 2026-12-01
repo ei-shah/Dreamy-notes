@@ -1,0 +1,93 @@
+/* Home.css - Simple & clean */
+
+.hero-home {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+
+.hero-home img {
+  
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   
+}
+
+.welcome-text h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+    font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+     background-image: linear-gradient(rgb(220, 157, 233),rgb(245, 128, 200));
+     opacity: calc(0.8);
+}
+
+.welcome-text p {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.2rem;
+    font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    text-shadow: 1px 1px 3px black;
+     background-image: linear-gradient(rgb(223, 150, 241),rgb(252, 100, 214));
+     opacity: calc(0.8);
+}
+
+
+/* FEATURES SECTION */
+.features-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff0f8;
+}
+
+.features-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #d66db2;
+}
+
+/* GRID */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.feature-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    margin-top: 10px;
+    color: #42304f;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+

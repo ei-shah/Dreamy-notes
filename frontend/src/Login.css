@@ -1,0 +1,82 @@
+/* Dreamy Login Form */
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./assets/home.jpg");
+    opacity: 0.6;
+}
+
+.login-box {
+    width: 350px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(181, 120, 255, 0.3);
+    text-align: center;
+}
+
+.login-box h2 {
+    color: rgb(82, 4, 104);
+    font-size: 2rem;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.6);
+    color: #461581;
+    font-size: 1rem;
+}
+
+.login-box input::placeholder {
+    color: #3c025f;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg,  #c20a6c, #330274);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-box button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(199, 156, 255, 0.5);
+      background: linear-gradient(135deg,  #d10271, #d805bc);
+    color: #310233;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.login-box {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}

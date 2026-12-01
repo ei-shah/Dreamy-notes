@@ -1,0 +1,89 @@
+/* About.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-image: linear-gradient(lightblue, rgb(245, 188, 223));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: purple;
+    font-family: "Comic Sans MS", "Arial Rounded MT Bold", "Pacifico", cursive, sans-serif;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+    margin-bottom: 20px;
+    position: relative;
+    top: auto;
+    left: auto;
+    
+}
+
+.hero h3 {
+    font-size: 40px;
+    color: purple;
+    font-family: "Comic Sans MS", "Arial Rounded MT Bold", "Pacifico", cursive, sans-serif;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+    margin-bottom: 20px;
+    position: relative;
+    top: auto;
+    left: auto;
+}
+
+.hero p {
+    font-size: 30px;
+    color: purple;
+    font-family: "Comic Sans MS", "Arial Rounded MT Bold", "Pacifico", cursive, sans-serif;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+    position: relative;
+    top: auto;
+    left: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        height: 400px;
+    }
+    
+    .hero h1 {
+        font-size: 30px;
+    }
+    
+    .hero h3 {
+        font-size: 24px;
+    }
+    
+    .hero p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 350px;
+    }
+    
+    .hero h1 {
+        font-size: 22px;
+    }
+    
+    .hero h3 {
+        font-size: 18px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+}

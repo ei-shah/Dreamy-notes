@@ -1,0 +1,130 @@
+{
+  "products": [
+    {
+      "name": "Sticker Pack",
+      "description": "50+ aesthetic stickers including stars, hearts, flowers, and motivational quotes. Perfect for decorating.",
+      "price": "700",
+      "image": "https://i.pinimg.com/736x/88/98/f7/8898f76e2cdf1f7cada7b213aa50abe1.jpg",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "name": "Washi Tape Set",
+      "price": 700,
+      "description": "Set of 5 decorative washi tapes with floral, polka dot, and pastel patterns. Easy to tear and reposition.",
+      "image": "https://i.pinimg.com/1200x/b4/a6/ee/b4a6ee5283f757e855d7c607a278b5e4.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Dreamy Desk Calendar",
+      "price": 1800,
+      "description": "2025 mini desk calendar with monthly inspirational quotes. Each month features beautiful pastel artwork.",
+      "image": "https://i.pinimg.com/736x/ea/48/70/ea48700aa02e67bb8f93624804b60026.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Pencil Case",
+      "price": 1100,
+      "description": "Cute kawaii pencil case with double zipper. Holds up to 30 pens and small stationery items.",
+      "image": "https://i.pinimg.com/736x/34/b0/20/34b020767b8750ccd30c62dca85a1eef.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Eraser Set",
+      "price": 400,
+      "description": "Pack of 6 fruit-shaped erasers. Soft and effective, doesn't damage paper. Collectible and fun!",
+      "image": "https://i.pinimg.com/1200x/db/8e/42/db8e42a4cf8c768e2ab8919a29e3ed47.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Ruler & Stencil Kit",
+      "price": 600,
+      "description": "Multifunctional ruler with cute stencils for drawing stars, hearts, and arrows. Perfect for bullet journaling.",
+      "image": "https://i.pinimg.com/736x/ec/3e/4c/ec3e4c950b6df049eae8aa8a73eaabee.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Dreamy Notes Bag",
+      "price": 2200,
+      "description": "Canvas tote bag with 'Dreamy Notes' print. Eco-friendly, washable, and perfect for carrying books.",
+      "image": "https://i.pinimg.com/1200x/61/8f/42/618f42c4986067182852e0decadb5564.jpg"
+    },
+    {
+      "id": "12",
+      "name": "Glitter Glue Set",
+      "price": 900,
+      "description": "Set of 4 glitter glue pens in pink, purple, gold, and silver. Adds sparkle to any project.",
+      "image": "https://i.pinimg.com/736x/c4/24/ff/c424ffbd2050ebf375462d60a0a07e8f.jpg"
+    },
+    {
+      "name": "12 Gelpen",
+      "description": "12 pièces/set Stylos effaçables parfaits comme cadeau - pointe fine, séchage rapide, design d'enveloppement de vanille et de millet noirs,",
+      "price": 400,
+      "image": "https://i.pinimg.com/1200x/c8/7d/6f/c87d6f367e0243ac49445d1bd2940c78.jpg",
+      "id": "5MXFYPGwVH8"
+    },
+    {
+      "name": "Pretty Journal",
+      "description": "Aesthetic pink journal perfect for notes, journaling, or daily planning.",
+      "price": 600,
+      "image": "https://i.pinimg.com/736x/1d/11/2e/1d112efe46e23be5a49203f35ee93d8d.jpg",
+      "id": "cP8f44g74Zs"
+    },
+    {
+      "name": "Cute Stationery Gift Box ",
+      "description": "This cute stationery gift box is perfect for school & gifts ,So aesthetic & adorable for girls ",
+      "price": 1200,
+      "image": "https://i.pinimg.com/736x/d3/e4/1c/d3e41c3ea19c08bc8470a7f42fa75468.jpg",
+      "id": "9mNNPI0nIKw"
+    },
+    {
+      "name": "Cute Stickers",
+      "description": "Cute Cartoon Theme Kawaii Stickers-20 Sheets",
+      "price": 50,
+      "image": "https://i.pinimg.com/736x/38/d8/7c/38d87c928cc1e1be3f281e5b4c7b5ec2.jpg",
+      "id": "wfOIz3E0LHQ"
+    },
+    {
+      "name": "Cute Makers Aesthetics, girly hobbies, ohuhu 320 markers set",
+      "description": "cute aesthetic, girly hobbies, Ohuhu markers, markers, markers, acrylic markers, coloring markers",
+      "price": 1100,
+      "image": "https://i.pinimg.com/736x/c0/57/e7/c057e70a625bf96eae95c8cd45b58ec6.jpg",
+      "id": "zubwQ3EqFHk"
+    },
+    {
+      "name": "Marca Texto Stitch ki c/ 6 unidades",
+      "description": "Marca Texto Stitch ki c/ 6 unidadesMarca Texto Stitch ki c/ 6 unidadesMarca Texto Stitch ki c/ 6 unidades",
+      "price": 200,
+      "image": "https://i.pinimg.com/736x/cb/02/39/cb023919cc97f4301f5b0eb4f273dad6.jpg",
+      "id": "hh1viYcuNIc"
+    },
+    {
+      "name": " Visit site  17     Profile  Save 1set Random Pattern Stapler & Staple",
+      "description": "Multicolor Collar Plastic Stapler Sets Embellished Office Binding Supplies",
+      "price": 40,
+      "image": "https://i.pinimg.com/1200x/22/cf/3f/22cf3f386c08389658add1ad7654bdbb.jpg",
+      "id": "MY6QCHzWVxg"
+    },
+    {
+      "name": "Kids Gadgets - Electronic Toys",
+      "description": "Mini Wireless Smart Sticker Printer",
+      "price": 700,
+      "image": "https://i.pinimg.com/1200x/98/78/29/9878291648fdb9e97900d0229866b86d.jpg",
+      "id": "1CQnmo7SqJI"
+    },
+    {
+      "name": "1pc Peach & Letter Graphic Random Memo Pad",
+      "description": "Multicolor Collar Paper Embellished Notebooks & Writing Pads",
+      "price": 100,
+      "image": "https://i.pinimg.com/1200x/30/ee/18/30ee1885c3a72c75f764c6a837962c27.jpg",
+      "id": "5wx2Ii1JkDs"
+    },
+    {
+      "name": " DIY Decorative Correction Tape",
+      "description": "Nouvelle Arrivée Kawaii Animaux Presse Type Décoratif Correction Bande Journal Papeterie Fournitures Scolaires",
+      "price": "400",
+      "image": "https://i.pinimg.com/736x/65/6a/a7/656aa71ae1ea7ae3c2995524cadcd0ff.jpg",
+      "id": "rDqElpBcjFk"
+    }
+  ]
+}

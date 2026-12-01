@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar - dreamy cloud gradient */
+.nav {
+    width: 100%;
+    height: 80px;
+    background: linear-gradient( #cda1d3 40%, #f381fd 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 14px 10px rgb(226, 223, 226);
+   
+}
+
+/* Logo section - dreamy style */
+.logo {
+    display: flex;
+    cursor: pointer;
+}
+
+.logo:hover {
+    filter: drop-shadow(0 8px 20px rgba(132, 10, 143, 0.5));
+    transform: translateY(-2px);
+}
+
+.logo-img {
+    width: 155px;
+    height: 145px;
+    transition: all 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.02) rotate(2deg);
+}
+
+.logo h2 {
+    font-size: 38px;
+    margin-left: -20px;
+    margin-top: 60px;
+    background: linear-gradient( #e614ca, #e04698);
+   
+    background-clip: text;
+    color: transparent;
+     font-family: "Comic Sans MS", "Arial Rounded MT Bold", "Pacifico", cursive, sans-serif;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.281);
+}
+
+/* Navigation links - cute cloud buttons */
+.nav-items {
+    display: flex;
+    gap: 25px;
+}
+
+.navlink {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 40px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+
+.navlink:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-3px) scale(1.05);
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.3);
+    color: #ee11be;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+.login-button{
+     text-decoration: none;
+   color: #ffffff;
+    width: 190px;
+   font-size: 25px;
+   padding: 5px 28px;
+   font-weight: bolder;
+    border-radius: 40px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    background: linear-gradient(  #cf9cd6 40%, #f381fd 100%);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+        font-family: "Comic Sans MS", "Arial Rounded MT Bold", "Pacifico", cursive, sans-serif;
+
+}
+.login-button:hover{
+     background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-3px) scale(1.05);
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 20px rgba(168, 85, 247, 0.3);
+    color: #ee11be;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+/* Mobile friendly - dreamy style */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+       
+        padding: 2px 10px;
+        
+    }
+    
+   
+    
+    .logo h2 {
+        font-size: 32px;
+        margin-top: 1px;
+       
+    }
+   
+    .logo-img {
+        width: 110px;
+        height: 90px;
+    }
+    
+    .nav-items {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        display: flex;
+    }
+    
+    .navlink {
+        padding: 6px 10px;
+        font-size: 10px;
+    }
+    
+    .navlink:hover {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+    
+  .login-button{
+   padding: 6px 16px;
+        font-size: 14px;
+  }
+}
+
+/* Tablet dreamy adjustments */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav {
+        padding: 0 35px;
+    }
+    
+    .logo h2 {
+        font-size: 40px;
+        margin-top: 20px;
+    }
+  
+    .logo-img {
+        top: 20px;
+        width: 140px;
+        height: 120px;
+    }
+}

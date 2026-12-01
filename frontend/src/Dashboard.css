@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+    background-image: url("./assets/home.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    background:linear-gradient(#42304f,#d66db2);
+    color:white;
+    padding:25px;
+}
+
+
+
+.sidebar button{
+    width:100%;
+    padding:14px;
+    margin-bottom:12px;
+    border:none;
+    border-radius:8px;
+    background:#42304f;
+    color:white;
+    font-size:15px;
+    text-align:left;
+    transition:.3s;
+}
+
+.sidebar button:hover{
+    background:#d66db2;
+}
+
+/* Main */
+
+.main{
+    flex:1;
+    padding:35px;
+}
+
+.main h1{
+    color:#2d2438;
+    margin-bottom:25px;
+}
+
+/* Form */
+
+.form-box{
+    background:rgba(214, 210, 210, 0.26);
+    padding:25px;
+    border-radius:12px;
+    max-width:700px;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+h1{
+    text-align: center;
+    background:linear-gradient(#42304f,#d66db2);
+ 
+    font-style: italic;
+    border: #2d2438;
+    border-radius: 5px;
+}
+.form-box input,
+.form-box textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    background-color: #c2b9b9;
+ 
+    border:1px solid #646060f3;
+    border-radius:8px;
+    outline:none;
+}
+.form-box input:hover{
+    border: 1px solid #2d2438;
+}
+.form-box textarea{
+    height:120px;
+    resize:none;
+}
+
+.form-box button{
+    background:#d66db2;
+    /* color:white; */
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    background:rgba(145, 140, 140, 0.829);
+    /* opacity: 0.7; */
+    font-style: italic;
+    border-collapse: separate;
+    border-radius:12px;
+    overflow:hidden;
+    color: #2d2438;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+th{
+     background:linear-gradient(#42304f,#d66db2);
+    color:#2d2438;
+    font-weight:600;
+}
+
+th,td{
+    padding:16px;
+    border-bottom:1px solid #eee;
+}
+tr{
+    text-align: center;
+}
+tr:hover{
+    background:#aba7ad9c;
+}
+
+/* Action buttons */
+
+button{
+    background:#8b5cf6;
+    color:white;
+    padding:8px 14px;
+    border:none;
+    margin: 6px;
+    border-radius:6px;
+    margin-right:8px;
+}
+
