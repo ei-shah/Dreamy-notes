@@ -9,7 +9,7 @@ import Footer from "./Footer";
 import Login from "./Login";
 
 import Dashboard from "./Dashboard";
-import AddProduct from "./Addproduct";
+import AddProduct from "./AddProduct";
 import ViewProducts from "./ViewProduct";
 import EditProduct from "./EditProduct";
 import { Routes, Route, useLocation } from "react-router-dom";
